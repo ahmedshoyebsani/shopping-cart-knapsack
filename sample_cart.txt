@@ -1,0 +1,12 @@
+SHOPPING_CART_V1
+Maximum capacity : 16
+Number of items  : 6
+
+Item Name         Size      Profit
+-----------------------------------
+Item_1               6           6
+Item_2              10           2
+Item_3               3           1
+Item_4               5           8
+Item_5               1           3
+Item_6               3           5
